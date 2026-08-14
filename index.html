@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emerie Jane — Tech Entrepreneur. Founder of Henacis.</title>
+<meta name="description" content="Emerie Jane is a Nigerian technology entrepreneur and founder of Henacis, building premium websites, AI-integrated platforms, and the vision for Africa's next generation of technology.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:title" content="Emerie Jane — Tech Entrepreneur. Founder of Henacis.">
+<meta property="og:description" content="Building technology that makes the world meaningfully better — from Nigeria, for the world.">
+<meta property="og:image" content="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#06080F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#06080F;--white:#FFFFFF;--gray:#8A94A8;--gmid:#4A5568;--glight:#B4BDD0;
+  --navy:#0B1F4B;--blue:#0055BB;--cyan:#00A8F0;--cyan2:#00D4FF;
+  --cdim:rgba(0,168,240,0.09);--cglow:rgba(0,168,240,0.22);
+  --border:rgba(255,255,255,0.07);--bblue:rgba(0,168,240,0.18);
+  --surf:rgba(255,255,255,0.035);--surfh:rgba(0,168,240,0.055);
+  --green:rgba(0,210,120,0.1);--gborder:rgba(0,210,120,0.25);
+  --amber:rgba(255,180,0,0.1);--aborder:rgba(255,180,0,0.28);
+  --purple:rgba(140,80,255,0.1);--pborder:rgba(140,80,255,0.28);
+  --fd:'Plus Jakarta Sans',sans-serif;--fb:'Space Grotesk',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:var(--fb);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--cyan);color:var(--black)}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:var(--black)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--blue),var(--cyan));border-radius:2px}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 52px;display:flex;align-items:center;justify-content:space-between;background:rgba(6,8,15,0.85);backdrop-filter:blur(24px);border-bottom:1px solid var(--border);transition:padding .3s}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-name{font-family:var(--fd);font-size:17px;font-weight:800;color:var(--white)}
+.nav-name span{background:linear-gradient(135deg,var(--blue),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-badge{font-family:var(--fb);font-size:10px;font-weight:700;color:var(--cyan);background:var(--cdim);border:1px solid var(--bblue);border-radius:100px;padding:2px 9px;letter-spacing:.08em;margin-left:4px}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+.nav-links a{color:var(--gray);text-decoration:none;font-family:var(--fb);font-size:13px;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{background:linear-gradient(135deg,var(--blue),var(--cyan))!important;color:var(--white)!important;padding:9px 20px!important;border-radius:8px!important;font-weight:600!important;box-shadow:0 0 20px rgba(0,168,240,.2)}
+.nav-cta:hover{opacity:.88;transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px}
+.mob{display:none;position:fixed;inset:0;background:rgba(6,8,15,.97);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:26px}
+.mob.open{display:flex}
+.mob a{color:var(--white);text-decoration:none;font-size:21px;font-weight:700;font-family:var(--fd)}
+.mob-x{position:absolute;top:24px;right:24px;background:none;border:none;color:var(--white);font-size:26px;cursor:pointer}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 420px;align-items:center;gap:60px;padding:130px 52px 80px;max-width:1280px;margin:0 auto;position:relative}
+.hero-bg{position:fixed;inset:0;background:radial-gradient(ellipse 55% 50% at 20% 50%,rgba(0,85,187,.14) 0%,transparent 65%),radial-gradient(ellipse 35% 30% at 85% 80%,rgba(0,168,240,.07) 0%,transparent 60%);pointer-events:none;z-index:-1}
+.hero-left{}
+.hero-ey{display:flex;align-items:center;gap:12px;margin-bottom:28px;animation:fu .9s ease .1s both}
+.hero-ey-line{width:36px;height:1.5px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+.hero-ey span{font-family:var(--fb);font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font-family:var(--fd);font-size:clamp(38px,5.5vw,80px);font-weight:800;line-height:.97;letter-spacing:-.036em;margin-bottom:28px;animation:fu .9s ease .2s both}
+.hero h1 .ital{font-style:italic;font-weight:300;background:linear-gradient(135deg,#5A9FFF,var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.role-strip{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:36px;animation:fu .9s ease .35s both}
+.rtag{font-family:var(--fb);font-size:12px;font-weight:500;color:var(--glight);padding:5px 14px;background:var(--surf);border:1px solid var(--border);border-radius:100px;transition:all .2s}
+.rtag.on{border-color:var(--bblue);color:var(--cyan);background:var(--cdim)}
+.hero-sub{font-family:var(--fb);font-size:clamp(14px,1.6vw,17px);color:var(--gray);max-width:480px;line-height:1.8;margin-bottom:40px;animation:fu .9s ease .45s both}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;animation:fu .9s ease .55s both}
+.btn-p{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--blue),var(--cyan));color:var(--white);padding:14px 28px;border-radius:10px;font-family:var(--fb);font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 4px 28px rgba(0,168,240,.28);transition:transform .2s,box-shadow .2s;border:none;cursor:pointer}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 8px 36px rgba(0,168,240,.42)}
+.btn-o{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--white);padding:14px 28px;border-radius:10px;font-family:var(--fb);font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--border);transition:border-color .2s,background .2s;cursor:pointer}
+.btn-o:hover{border-color:var(--bblue);background:var(--cdim)}
+
+/* ── HERO PHOTO ── */
+.hero-photo-wrap{position:relative;animation:fu .9s ease .3s both}
+.hero-photo-outer{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--bblue);box-shadow:0 0 60px rgba(0,168,240,.18),0 32px 80px rgba(0,0,0,.5)}
+.hero-photo-outer img{width:100%;height:520px;object-fit:cover;object-position:center top;display:block;filter:brightness(.95) contrast(1.05)}
+.hero-photo-outer::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,8,15,.7) 100%)}
+.hero-photo-tag{position:absolute;bottom:20px;left:20px;right:20px;z-index:2;background:rgba(6,8,15,.72);backdrop-filter:blur(12px);border:1px solid var(--bblue);border-radius:14px;padding:14px 18px;display:flex;align-items:center;gap:12px}
+.photo-tag-dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan);animation:blink 2s infinite;flex-shrink:0}
+.photo-tag-text{font-family:var(--fb);font-size:12px;color:var(--glight);line-height:1.4}
+.photo-tag-text strong{color:var(--white);display:block;font-size:13px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-glow{position:absolute;top:-40px;right:-40px;width:300px;height:300px;background:radial-gradient(circle,rgba(0,168,240,.12) 0%,transparent 70%);border-radius:50%;pointer-events:none}
+@keyframes fu{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── LAYOUT ── */
+.sw{max-width:1200px;margin:0 auto;padding:100px 52px}
+.divider{border:none;border-top:1px solid var(--border);margin:0 52px}
+.ey{display:flex;align-items:center;gap:10px;font-family:var(--fb);font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.eyl{width:24px;height:1px;background:var(--cyan)}
+.stitle{font-family:var(--fd);font-size:clamp(26px,3.5vw,48px);font-weight:800;line-height:1.06;letter-spacing:-.025em;margin-bottom:16px}
+.ssub{font-family:var(--fb);font-size:16px;color:var(--gray);max-width:530px;line-height:1.8;margin-bottom:56px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ── ABOUT ── */
+.about-g{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about-photo{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--bblue);box-shadow:0 0 48px rgba(0,168,240,.14)}
+.about-photo img{width:100%;height:520px;object-fit:cover;object-position:center top;display:block}
+.about-photo-badge{position:absolute;bottom:16px;left:16px;right:16px;background:rgba(6,8,15,.78);backdrop-filter:blur(12px);border:1px solid var(--bblue);border-radius:12px;padding:12px 16px}
+.about-photo-badge p{font-family:var(--fb);font-size:12px;color:var(--glight)}
+.about-photo-badge strong{color:var(--cyan);font-size:13px}
+.about-copy p{font-family:var(--fb);font-size:16px;color:var(--gray);line-height:1.88;margin-bottom:20px}
+.about-copy p strong{color:var(--white)}
+.about-copy p em{color:var(--cyan);font-style:normal;font-weight:500}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.stat-box{padding:20px 16px;background:var(--surf);border:1px solid var(--border);border-radius:14px;text-align:center;transition:border-color .3s}
+.stat-box:hover{border-color:var(--bblue)}
+.stat-box .sn{font-family:var(--fd);font-size:28px;font-weight:800;background:linear-gradient(135deg,var(--white),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.stat-box .sl{font-family:var(--fb);font-size:11px;color:var(--gray);letter-spacing:.06em;text-transform:uppercase;margin-top:5px}
+
+/* ── PROJECTS ── */
+
+.psvg{width:100%;height:100%;position:absolute;inset:0;overflow:hidden}
+.psvg svg{width:100%;height:100%;display:block}
+.pthumb img{width:100%;height:100%;object-fit:cover;object-position:center 15%;display:block}
+.pthumb{position:relative}
+.pcard-link{display:contents;text-decoration:none}
+
+.proj-g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{background:var(--surf);border:1px solid var(--border);border-radius:18px;overflow:hidden;transition:border-color .35s,transform .35s,box-shadow .35s}
+.pcard:hover{border-color:var(--bblue);transform:translateY(-6px);box-shadow:0 20px 56px rgba(0,168,240,.08)}
+.pcard.feat{grid-column:span 2}
+.pthumb{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.pcard .pthumb{aspect-ratio:16/9}
+.pcard.feat .pthumb{aspect-ratio:21/9}
+.pcover{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px}
+.pcov-icon{font-size:34px;opacity:.9}
+.pcov-title{font-family:var(--fd);font-size:14px;font-weight:800;color:rgba(255,255,255,.88);letter-spacing:.04em;text-align:center}
+.pcov-sub{font-family:var(--fb);font-size:10px;color:rgba(255,255,255,.38);letter-spacing:.07em;text-transform:uppercase}
+.pcov-line{width:34px;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:2px;margin-top:4px}
+.cv-lgx{background:linear-gradient(135deg,#0A0A14,#1a0a2e 45%,#0d1a3a)}
+.cv-akogu{background:linear-gradient(135deg,#12100A,#2e2410 50%,#1a180a)}
+.cv-ghf{background:linear-gradient(135deg,#061508,#0d2e10 50%,#091c0b)}
+.cv-dck{background:linear-gradient(135deg,#0A0A0A,#0d1a2e 50%,#061018)}
+.cv-oxford{background:linear-gradient(135deg,#100a08,#2e1a10 50%,#1a0e06)}
+.cv-hotel{background:linear-gradient(135deg,#090d1a,#0b1535 50%,#06091a)}
+.cv-hosp{background:linear-gradient(135deg,#060d12,#082030 50%,#04111a)}
+.cv-dental{background:linear-gradient(135deg,#06100c,#0a2820 50%,#051510)}
+.cv-rest{background:linear-gradient(135deg,#12080a,#2e1015 50%,#1a080c)}
+.cv-school{background:linear-gradient(135deg,#0a0a14,#141030 50%,#0c0820)}
+.pstatus{position:absolute;top:12px;right:12px;z-index:1;font-family:var(--fb);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:100px}
+.s-live{background:rgba(0,255,128,.13);border:1px solid rgba(0,255,128,.28);color:#00FF80}
+.s-concept{background:var(--cdim);border:1px solid var(--bblue);color:var(--cyan)}
+.pbody{padding:20px 22px}
+.pbody h3{font-family:var(--fd);font-size:16px;font-weight:700;margin-bottom:6px;line-height:1.25}
+.plbl{font-family:var(--fb);font-size:10px;font-weight:700;color:var(--gmid);letter-spacing:.07em;text-transform:uppercase;margin-bottom:5px}
+.pbody p{font-family:var(--fb);font-size:13px;color:var(--gray);line-height:1.65;margin-bottom:12px}
+.ptechs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}
+.ptag{font-family:var(--fb);font-size:10px;font-weight:600;color:var(--cyan);background:var(--cdim);border:1px solid rgba(0,168,240,.18);padding:2px 8px;border-radius:100px;letter-spacing:.06em;text-transform:uppercase}
+.plink{display:inline-flex;align-items:center;gap:5px;font-family:var(--fb);font-size:12px;font-weight:600;color:var(--gmid);text-decoration:none;transition:color .2s,gap .2s;letter-spacing:.04em;text-transform:uppercase}
+.plink:hover{color:var(--cyan);gap:9px}
+
+/* ── TIMELINE ── */
+.tl{position:relative;padding-left:36px}
+.tl::before{content:'';position:absolute;top:8px;left:0;bottom:8px;width:1px;background:linear-gradient(180deg,var(--blue),var(--cyan),transparent)}
+.tli{position:relative;margin-bottom:52px}
+.tli::before{content:'';position:absolute;left:-40px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cglow)}
+.tl-dt{font-family:var(--fb);font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.tli h3{font-family:var(--fd);font-size:21px;font-weight:700;margin-bottom:4px}
+.tl-role{font-family:var(--fb);font-size:13px;color:var(--gmid);margin-bottom:12px}
+.tli p{font-family:var(--fb);font-size:15px;color:var(--gray);line-height:1.78;max-width:540px}
+
+/* ── SKILLS ── */
+.sk-g{display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
+.sk-item{padding:20px 10px;background:var(--surf);border:1px solid var(--border);border-radius:13px;text-align:center;transition:border-color .3s,transform .2s,background .3s;cursor:default}
+.sk-item:hover{border-color:var(--bblue);transform:translateY(-4px);background:var(--surfh)}
+.sk-icon{font-size:24px;margin-bottom:8px}
+.sk-name{font-family:var(--fb);font-size:10px;font-weight:600;color:var(--gray);letter-spacing:.04em;line-height:1.4}
+
+/* ── CONTENT ── */
+.ct-g{display:grid;grid-template-columns:2fr 1fr;gap:36px}
+.yt-box{background:var(--surf);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.yt-ph{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#090d1a,#0b1a35);cursor:pointer;transition:opacity .2s}
+.yt-ph:hover{opacity:.88}
+.yt-play{width:56px;height:56px;background:rgba(255,0,0,.85);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px;box-shadow:0 8px 28px rgba(255,0,0,.3)}
+.yt-lbl{font-family:var(--fb);font-size:13px;color:rgba(255,255,255,.5);text-align:center;padding:0 24px;line-height:1.6}
+.yt-info{padding:18px 22px}
+.yt-info h4{font-family:var(--fd);font-size:16px;font-weight:700;margin-bottom:5px}
+.yt-info p{font-family:var(--fb);font-size:13px;color:var(--gray)}
+.ct-side{display:flex;flex-direction:column;gap:13px}
+.ct-card{padding:18px;background:var(--surf);border:1px solid var(--border);border-radius:13px;transition:border-color .3s}
+.ct-card:hover{border-color:var(--bblue)}
+.ct-cat{font-family:var(--fb);font-size:10px;font-weight:700;color:var(--cyan);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.ct-card h4{font-family:var(--fd);font-size:14px;font-weight:700;margin-bottom:5px;line-height:1.3}
+.ct-card p{font-family:var(--fb);font-size:12px;color:var(--gray);line-height:1.6}
+.ct-tag{display:inline-block;margin-top:8px;font-family:var(--fb);font-size:10px;font-weight:600;color:var(--gmid);letter-spacing:.08em;text-transform:uppercase}
+
+/* ── TESTIMONIALS ── */
+.ts-g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tcard{padding:28px 24px;background:var(--surf);border:1px solid var(--border);border-radius:18px;position:relative;transition:border-color .3s,transform .3s}
+.tcard::before{content:'"';position:absolute;top:16px;right:20px;font-family:var(--fd);font-size:56px;font-weight:300;font-style:italic;color:rgba(0,168,240,.1);line-height:1}
+.tcard:hover{border-color:var(--bblue);transform:translateY(-4px)}
+.tstars{color:#FFC800;font-size:12px;letter-spacing:2px;margin-bottom:12px}
+.tcard blockquote{font-family:var(--fb);font-size:14px;color:var(--glight);line-height:1.82;margin-bottom:20px;font-style:italic}
+.tauth{display:flex;align-items:center;gap:10px}
+.tavatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:13px;font-weight:700;color:white;flex-shrink:0;border:1px solid var(--bblue)}
+.tname{font-family:var(--fd);font-size:13px;font-weight:700;margin-bottom:2px}
+.trole{font-family:var(--fb);font-size:11px;color:var(--gray)}
+
+/* ── RESEARCH ── */
+.res-g{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-bottom:56px}
+.rcard{background:var(--surf);border:1px solid var(--border);border-radius:16px;padding:28px;transition:border-color .3s,transform .3s;position:relative;overflow:hidden}
+.rcard::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));opacity:0;transition:opacity .3s}
+.rcard:hover{border-color:var(--bblue);transform:translateY(-4px)}
+.rcard:hover::before{opacity:1}
+.rcard.wide{grid-column:span 2}
+.rc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:16px}
+.rc-icon{width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.ic-b{background:var(--cdim);border:1px solid var(--bblue)}
+.ic-g{background:var(--green);border:1px solid var(--gborder)}
+.ic-p{background:var(--purple);border:1px solid var(--pborder)}
+.ic-a{background:var(--amber);border:1px solid var(--aborder)}
+.rbadges{display:flex;flex-wrap:wrap;gap:5px}
+.rbadge{font-family:var(--fb);font-size:9px;font-weight:700;padding:3px 9px;border-radius:100px;letter-spacing:.07em;text-transform:uppercase}
+.rb-r{background:var(--cdim);border:1px solid var(--bblue);color:var(--cyan)}
+.rb-a{background:var(--green);border:1px solid var(--gborder);color:#00D278}
+.rb-p{background:var(--amber);border:1px solid var(--aborder);color:#FFC800}
+.rb-v{background:var(--purple);border:1px solid var(--pborder);color:#A86AFF}
+.rcard h3{font-family:var(--fd);font-size:17px;font-weight:700;line-height:1.3;margin-bottom:9px}
+.rcard p{font-family:var(--fb);font-size:13px;color:var(--gray);line-height:1.75;margin-bottom:15px}
+.rc-meta{display:flex;flex-wrap:wrap;gap:14px;font-family:var(--fb);font-size:11px;color:var(--gmid);border-top:1px solid var(--border);padding-top:14px}
+.rc-link{display:inline-flex;align-items:center;gap:5px;font-family:var(--fb);font-size:12px;font-weight:600;color:var(--cyan);text-decoration:none;transition:gap .2s;margin-top:5px}
+.rc-link:hover{gap:9px}
+.rc-pending{color:var(--gray);font-weight:500;cursor:default}
+
+/* ── ARTICLES ── */
+.art-g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:48px}
+.acard{background:var(--surf);border:1px solid var(--border);border-radius:15px;overflow:hidden;transition:border-color .3s,transform .3s}
+.acard:hover{border-color:var(--bblue);transform:translateY(-4px)}
+.acard-cover{aspect-ratio:16/8;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;padding:18px}
+.acard-cover .ac-icon{font-size:30px;opacity:.88}
+.acard-cover .ac-title{font-family:var(--fd);font-size:12px;font-weight:800;color:rgba(255,255,255,.75);text-align:center}
+.acard-cover .ac-line{width:28px;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:2px;margin-top:3px}
+.cv-eye{background:linear-gradient(135deg,#060d18,#082035)}
+.cv-ai{background:linear-gradient(135deg,#080614,#140828)}
+.cv-biz{background:linear-gradient(135deg,#140808,#2a1010)}
+.cv-afr{background:linear-gradient(135deg,#080d06,#152508)}
+.cv-edu{background:linear-gradient(135deg,#0a0810,#1a1028)}
+.cv-fut{background:linear-gradient(135deg,#060c10,#0a1e30)}
+.acard-body{padding:16px 18px}
+.acat{font-family:var(--fb);font-size:9px;font-weight:700;color:var(--cyan);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.acard-body h3{font-family:var(--fd);font-size:14px;font-weight:700;line-height:1.3;margin-bottom:6px}
+.acard-body p{font-family:var(--fb);font-size:12px;color:var(--gray);line-height:1.65;margin-bottom:10px}
+.art-meta{display:flex;align-items:center;justify-content:space-between;font-family:var(--fb);font-size:10px;color:var(--gmid)}
+.art-read{color:var(--cyan);font-weight:600}
+
+/* ── RESEARCH AREAS ── */
+.areas-g{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:56px}
+.area-card{padding:24px 16px;background:var(--surf);border:1px solid var(--border);border-radius:14px;text-align:center;transition:border-color .3s,transform .2s,background .3s;cursor:default}
+.area-card:hover{border-color:var(--bblue);transform:translateY(-4px);background:var(--surfh)}
+.area-icon{font-size:26px;margin-bottom:10px}
+.area-name{font-family:var(--fd);font-size:13px;font-weight:700;margin-bottom:5px;line-height:1.3}
+.area-desc{font-family:var(--fb);font-size:11px;color:var(--gray);line-height:1.55}
+
+/* ── IN PROGRESS ── */
+.ip-g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ip-card{background:var(--surf);border:1px solid var(--border);border-radius:15px;padding:24px;transition:border-color .3s}
+.ip-card:hover{border-color:var(--bblue)}
+.ip-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.ip-icon{font-size:20px}
+.ip-status{font-family:var(--fb);font-size:9px;font-weight:700;padding:3px 10px;border-radius:100px;letter-spacing:.08em;text-transform:uppercase}
+.st-p{background:rgba(0,210,120,.1);border:1px solid rgba(0,210,120,.3);color:#00D278}
+.st-r{background:var(--amber);border:1px solid var(--aborder);color:#FFC800}
+.st-s{background:var(--cdim);border:1px solid var(--bblue);color:var(--cyan)}
+.ip-card h4{font-family:var(--fd);font-size:14px;font-weight:700;margin-bottom:7px;line-height:1.3}
+.ip-card p{font-family:var(--fb);font-size:12px;color:var(--gray);line-height:1.65;margin-bottom:13px}
+.ip-bar{background:var(--border);border-radius:100px;height:3px;overflow:hidden;margin-bottom:6px}
+.ip-fill{height:100%;border-radius:100px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+.ip-lbl{font-family:var(--fb);font-size:10px;color:var(--gmid)}
+
+/* ── PHIL QUOTE ── */
+.phil-box{background:linear-gradient(135deg,rgba(11,31,75,.32),rgba(0,85,187,.1));border:1px solid var(--bblue);border-radius:22px;padding:64px;text-align:center;position:relative;overflow:hidden;margin-bottom:56px}
+.phil-box::before{content:'"';position:absolute;top:10px;left:28px;font-family:var(--fd);font-size:110px;font-weight:800;font-style:italic;color:rgba(0,168,240,.06);line-height:1;pointer-events:none}
+.phil-box blockquote{font-family:var(--fd);font-size:clamp(16px,2.2vw,24px);font-weight:500;font-style:italic;color:var(--glight);line-height:1.72;max-width:720px;margin:0 auto 18px;position:relative}
+.phil-box blockquote .hl{font-style:normal;font-weight:800;background:linear-gradient(135deg,#5A9FFF,var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.phil-cite{font-family:var(--fb);font-size:12px;color:var(--gmid);letter-spacing:.1em;text-transform:uppercase}
+
+/* ── VISION ── */
+.vis-box{background:linear-gradient(135deg,rgba(11,31,75,.28),rgba(0,85,187,.09));border-radius:24px;border:1px solid var(--bblue);padding:72px;position:relative;overflow:hidden}
+.vis-box::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 100% 50%,rgba(0,168,240,.06) 0%,transparent 70%)}
+.vis-body{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px;position:relative}
+.vis-body p{font-family:var(--fb);font-size:15px;color:var(--gray);line-height:1.88}
+.vis-body p strong{color:var(--white)}
+.vpillars{display:flex;flex-direction:column;gap:12px}
+.vpillar{display:flex;gap:13px;align-items:flex-start;padding:15px 16px;background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:11px}
+.vp-ic{font-size:18px;flex-shrink:0;margin-top:1px}
+.vp-t{font-family:var(--fd);font-size:13px;font-weight:700;margin-bottom:3px}
+.vp-d{font-family:var(--fb);font-size:12px;color:var(--gray);line-height:1.55}
+
+/* ── CONTACT ── */
+.con-g{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.con-left h2{font-family:var(--fd);font-size:clamp(28px,3.5vw,44px);font-weight:800;letter-spacing:-.025em;line-height:1.1;margin-bottom:16px}
+.con-left p{font-family:var(--fb);font-size:16px;color:var(--gray);line-height:1.75;margin-bottom:30px}
+.con-opts{display:flex;flex-direction:column;gap:10px}
+.con-soc-note{font-family:var(--fb);font-size:11px;color:var(--gmid);margin-top:10px}
+.con-opt{display:flex;align-items:center;gap:12px;padding:13px 16px;background:var(--surf);border:1px solid var(--border);border-radius:11px;text-decoration:none;color:var(--gray);font-family:var(--fb);font-size:14px;font-weight:500;transition:border-color .2s,color .2s,background .2s}
+.con-opt:hover{border-color:var(--bblue);color:var(--white);background:var(--surfh)}
+.con-ic{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:var(--cdim)}
+.cal-wrap{margin-top:16px;padding:16px;background:var(--surf);border:1px dashed var(--bblue);border-radius:11px;text-align:center}
+.cal-wrap p{font-family:var(--fb);font-size:13px;color:var(--gmid);margin-bottom:8px}
+.cal-wrap a{display:inline-flex;align-items:center;gap:6px;color:var(--cyan);font-family:var(--fb);font-size:13px;font-weight:600;text-decoration:none}
+.cf{background:var(--surf);border:1px solid var(--border);border-radius:20px;padding:34px}
+.ff{margin-bottom:16px}
+.ff label{display:block;font-family:var(--fb);font-size:11px;font-weight:700;color:var(--gray);letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
+.ff input,.ff select,.ff textarea{width:100%;background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:9px;color:var(--white);font-family:var(--fb);font-size:14px;padding:11px 14px;outline:none;transition:border-color .2s;resize:vertical}
+.ff input:focus,.ff select:focus,.ff textarea:focus{border-color:rgba(0,168,240,.45)}
+.ff select option{background:#0D1321}
+.ff input::placeholder,.ff textarea::placeholder{color:var(--gmid)}
+.ff2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fsub{width:100%;background:linear-gradient(135deg,var(--blue),var(--cyan));color:var(--white);border:none;cursor:pointer;padding:13px;border-radius:9px;font-family:var(--fb);font-size:14px;font-weight:700;margin-top:4px;transition:opacity .2s,transform .2s;box-shadow:0 4px 22px rgba(0,168,240,.22)}
+.fsub:hover{opacity:.88;transform:translateY(-1px)}
+
+/* ── SOCIAL ICONS ── */
+.soc-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.soc-a{width:38px;height:38px;background:var(--surf);border:1px solid var(--border);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--gray);text-decoration:none;transition:border-color .2s,color .2s,background .2s;flex-shrink:0}
+.soc-a:hover{border-color:var(--bblue);color:var(--cyan);background:var(--cdim)}
+.soc-a svg{display:block}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--border);max-width:1200px;margin:0 auto;padding:44px 52px 32px}
+.fi{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;margin-bottom:28px}
+.fn{font-family:var(--fd);font-size:18px;font-weight:800}
+.fn span{background:linear-gradient(135deg,var(--blue),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.flinks{display:flex;gap:22px;flex-wrap:wrap}
+.flinks a{color:var(--gray);text-decoration:none;font-family:var(--fb);font-size:13px;transition:color .2s}
+.flinks a:hover{color:var(--white)}
+.fsoc-row{display:flex;gap:9px}
+.fsoc-note{font-family:var(--fb);font-size:11px;color:var(--gmid);margin-top:10px}
+.fbot{border-top:1px solid var(--border);padding-top:20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fbot p{font-family:var(--fb);font-size:12px;color:var(--gmid)}
+.fhc{font-family:var(--fb);font-size:12px;color:var(--gmid);display:flex;align-items:center;gap:5px}
+.fhc a{color:var(--cyan);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:5px;transition:opacity .2s}
+.fhc a:hover{opacity:.75}
+.fhc img{width:17px;height:17px;object-fit:contain;vertical-align:middle}
+
+@media(max-width:1024px){
+  nav{padding:14px 24px}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero{grid-template-columns:1fr;padding:116px 24px 70px;gap:36px}
+  .hero-photo-outer img{height:380px}
+  .hero-photo-wrap{order:-1}
+  .sw{padding:72px 24px}
+  .divider{margin:0 24px}
+  .about-g{grid-template-columns:1fr;gap:40px}
+  .about-photo img{height:420px}
+  .proj-g{grid-template-columns:1fr 1fr}
+  .pcard.feat{grid-column:span 2}
+  .sk-g{grid-template-columns:repeat(4,1fr)}
+  .ct-g{grid-template-columns:1fr}
+  .ts-g{grid-template-columns:1fr 1fr}
+  .res-g{grid-template-columns:1fr}
+  .rcard.wide{grid-column:span 1}
+  .art-g{grid-template-columns:1fr 1fr}
+  .areas-g{grid-template-columns:repeat(3,1fr)}
+  .ip-g{grid-template-columns:1fr 1fr}
+  .vis-body{grid-template-columns:1fr}
+  .vis-box{padding:48px 28px}
+  .con-g{grid-template-columns:1fr;gap:40px}
+  footer{padding:36px 24px 26px}
+  .phil-box{padding:44px 28px}
+}
+@media(max-width:640px){
+  .hero h1{font-size:36px}
+  .proj-g{grid-template-columns:1fr}
+  .pcard.feat{grid-column:span 1}
+  .pcard.feat .pthumb{aspect-ratio:16/9}
+  .sk-g{grid-template-columns:repeat(3,1fr);gap:9px}
+  .ts-g{grid-template-columns:1fr}
+  .art-g{grid-template-columns:1fr}
+  .areas-g{grid-template-columns:repeat(2,1fr)}
+  .ip-g{grid-template-columns:1fr}
+  .ff2{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr}
+}
+
+/* ── LIGHT / DARK THEME TOGGLE ── */
+:root {
+  --transition-theme: background 0.35s ease, color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* LIGHT MODE overrides */
+body.light {
+  --black:  #F4F6FB;
+  --white:  #0D1117;
+  --gray:   #52596A;
+  --gmid:   #8892A4;
+  --glight: #2D3340;
+  --navy:   #EAF0FF;
+  --blue:   #0055BB;
+  --cyan:   #0077CC;
+  --cyan2:  #0099EE;
+  --cdim:   rgba(0,85,187,0.10);
+  --cglow:  rgba(0,85,187,0.18);
+  --border: rgba(0,0,0,0.10);
+  --bblue:  rgba(0,85,187,0.22);
+  --surf:   rgba(0,0,0,0.04);
+  --surfh:  rgba(0,85,187,0.07);
+  background: #F4F6FB;
+  color: #0D1117;
+}
+
+/* Smooth transitions on EVERYTHING when theme switches */
+body, body * {
+  transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+body.light nav {
+  background: rgba(244,246,251,0.90) !important;
+  border-bottom-color: rgba(0,0,0,0.08) !important;
+}
+
+body.light .hero-bg,
+body.light .hero-cover {
+  background:
+    radial-gradient(ellipse 60% 55% at 20% 50%, rgba(0,85,187,0.08) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 35% at 85% 80%, rgba(0,120,200,0.05) 0%, transparent 60%);
+}
+
+body.light .hero-grid {
+  background-image:
+    linear-gradient(rgba(0,85,187,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,85,187,0.08) 1px, transparent 1px);
+}
+
+body.light .hero h1,
+body.light .stitle,
+body.light .section-title { color: #0D1117; }
+
+body.light .hero-sub,
+body.light .ssub,
+body.light .section-sub { color: #52596A; }
+
+body.light .nav-name,
+body.light .nav-logo-text { color: #0D1117; }
+
+body.light .nav-links a { color: #52596A; }
+body.light .nav-links a:hover { color: #0D1117; }
+
+body.light .mob {
+  background: rgba(244,246,251,0.98);
+}
+body.light .mob a { color: #0D1117; }
+body.light .mob-x { color: #0D1117; }
+
+body.light .btn-o {
+  color: #0D1117;
+  border-color: rgba(0,0,0,0.15);
+}
+body.light .btn-o:hover {
+  background: rgba(0,85,187,0.07);
+  border-color: rgba(0,85,187,0.3);
+}
+
+body.light .soc-a,
+body.light .con-link,
+body.light .con-opt {
+  background: rgba(0,0,0,0.04);
+  border-color: rgba(0,0,0,0.10);
+  color: #52596A;
+}
+body.light .soc-a:hover,
+body.light .con-link:hover,
+body.light .con-opt:hover {
+  border-color: rgba(0,85,187,0.3);
+  background: rgba(0,85,187,0.06);
+  color: #0D1117;
+}
+
+body.light .mbanner {
+  background: linear-gradient(180deg, transparent, rgba(0,85,187,0.04), transparent);
+}
+
+body.light footer,
+body.light .fbot { border-color: rgba(0,0,0,0.09); }
+
+body.light .fc a { color: #52596A; }
+body.light .fc a:hover { color: #0D1117; }
+body.light .fc h4 { color: #0D1117; }
+body.light .fb-brand p,
+body.light .footer-brand p { color: #52596A; }
+
+body.light .nl-form input,
+body.light .ff input,
+body.light .ff select,
+body.light .ff textarea {
+  background: rgba(0,0,0,0.04);
+  border-color: rgba(0,0,0,0.12);
+  color: #0D1117;
+}
+body.light .ff input:focus,
+body.light .ff select:focus,
+body.light .ff textarea:focus {
+  border-color: rgba(0,85,187,0.45);
+}
+body.light .ff select option { background: #F4F6FB; color: #0D1117; }
+body.light .ff label { color: #52596A; }
+body.light .ff input::placeholder,
+body.light .ff textarea::placeholder { color: #8892A4; }
+
+body.light .cf,
+body.light .con-form { background: rgba(0,0,0,0.03); border-color: rgba(0,0,0,0.09); }
+
+body.light .about-photo-badge,
+body.light .founder-photo-tag,
+body.light .hero-photo-tag {
+  background: rgba(244,246,251,0.85);
+  border-color: rgba(0,85,187,0.2);
+}
+body.light .about-photo-badge p,
+body.light .founder-photo-tag p { color: #52596A; }
+
+body.light .tcard blockquote { color: #2D3340; }
+body.light .tname { color: #0D1117; }
+body.light .trole { color: #52596A; }
+body.light .tstars { color: #E6A800; }
+
+body.light .vis-box {
+  background: linear-gradient(135deg, rgba(0,85,187,0.06), rgba(0,120,200,0.04));
+  border-color: rgba(0,85,187,0.18);
+}
+
+body.light .vpillar {
+  background: rgba(0,0,0,0.03);
+  border-color: rgba(0,0,0,0.09);
+}
+
+body.light .rcard,
+body.light .acard,
+body.light .ip-card,
+body.light .ins-card,
+body.light .ct-card,
+body.light .sol-card,
+body.light .port-card,
+body.light .ind-card,
+body.light .area-card,
+body.light .sk-item,
+body.light .stat-box,
+body.light .tcard,
+body.light .about-card,
+body.light .acard,
+body.light .ins-card,
+body.light .yt-box,
+body.light .careers-box {
+  background: rgba(255,255,255,0.7);
+  border-color: rgba(0,0,0,0.09);
+}
+
+body.light .rcard:hover,
+body.light .acard:hover,
+body.light .ip-card:hover,
+body.light .ins-card:hover,
+body.light .ct-card:hover,
+body.light .sol-card:hover,
+body.light .port-card:hover,
+body.light .ind-card:hover,
+body.light .area-card:hover,
+body.light .sk-item:hover,
+body.light .stat-box:hover,
+body.light .tcard:hover {
+  border-color: rgba(0,85,187,0.3);
+  background: rgba(255,255,255,0.95);
+}
+
+body.light .rcard h3,
+body.light .acard-body h3,
+body.light .ip-card h4,
+body.light .ins-card h3,
+body.light .sol-card h3,
+body.light .port-info h3,
+body.light .yt-info h4 { color: #0D1117; }
+
+body.light .rcard p,
+body.light .acard-body p,
+body.light .ip-card p,
+body.light .ins-card p,
+body.light .sol-card p,
+body.light .port-info p,
+body.light .yt-info p,
+body.light .vp-d,
+body.light .area-desc,
+body.light .sk-name { color: #52596A; }
+
+body.light .hero-photo-outer,
+body.light .about-photo,
+body.light .founder-photo {
+  border-color: rgba(0,85,187,0.25);
+  box-shadow: 0 0 40px rgba(0,85,187,0.12), 0 20px 60px rgba(0,0,0,0.15);
+}
+
+body.light .about-logo-wrap {
+  background: linear-gradient(135deg, #EAF0FF, rgba(0,85,187,0.08));
+  border-color: rgba(0,85,187,0.2);
+}
+
+body.light .tl::before {
+  background: linear-gradient(180deg, var(--blue), var(--cyan), transparent);
+}
+body.light .tli::before { background: var(--blue); box-shadow: 0 0 10px rgba(0,85,187,0.3); }
+body.light .tl-dt { color: var(--blue); }
+body.light .tli h3 { color: #0D1117; }
+body.light .tl-role { color: #8892A4; }
+body.light .tli p { color: #52596A; }
+
+body.light .cal-wrap {
+  background: rgba(0,0,0,0.03);
+  border-color: rgba(0,85,187,0.2);
+}
+
+body.light .phil-box {
+  background: linear-gradient(135deg, rgba(0,85,187,0.06), rgba(0,120,200,0.04));
+  border-color: rgba(0,85,187,0.2);
+}
+body.light .phil-box blockquote { color: #2D3340; }
+
+body.light ::-webkit-scrollbar-track { background: #F4F6FB; }
+body.light .fhc { color: #8892A4; }
+body.light .fbot p { color: #8892A4; }
+body.light .eyl { background: var(--blue); }
+body.light .hero-ey-line { background: linear-gradient(90deg, var(--blue), var(--cyan)); }
+
+/* ── THEME TOGGLE BUTTON ── */
+.theme-toggle {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 200;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--bblue);
+  background: rgba(6,8,15,0.85);
+  backdrop-filter: blur(16px);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 24px rgba(0,168,240,0.22);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.35s, border-color 0.35s;
+  outline: none;
+}
+.theme-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 32px rgba(0,168,240,0.4);
+}
+body.light .theme-toggle {
+  background: rgba(244,246,251,0.90);
+  border-color: rgba(0,85,187,0.3);
+  box-shadow: 0 4px 24px rgba(0,85,187,0.18);
+}
+.theme-toggle .icon-dark,
+.theme-toggle .icon-light { transition: opacity 0.3s, transform 0.3s; position: absolute; }
+.theme-toggle .icon-dark  { opacity: 1;  transform: scale(1); }
+.theme-toggle .icon-light { opacity: 0;  transform: scale(0.7); }
+body.light .theme-toggle .icon-dark  { opacity: 0;  transform: scale(0.7); }
+body.light .theme-toggle .icon-light { opacity: 1;  transform: scale(1); }
+
+/* tooltip */
+.theme-toggle::after {
+  content: attr(data-tip);
+  position: absolute;
+  right: 60px;
+  background: rgba(6,8,15,0.88);
+  color: #fff;
+  font-family: var(--fb, 'Space Grotesk', sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 7px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+  letter-spacing: 0.04em;
+}
+body.light .theme-toggle::after {
+  background: rgba(244,246,251,0.92);
+  color: #0D1117;
+}
+.theme-toggle:hover::after { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="hero-bg"></div>
+
+<!-- NAV -->
+<nav id="top">
+  <a href="#top" class="nav-brand">
+    <span class="nav-name">Emerie <span>Jane</span></span>
+    <span class="nav-badge">Henacis Founder</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#experience">Journey</a></li>
+    <li><a href="#content">Content</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#contact" class="nav-cta">Work With Me</a></li>
+  </ul>
+  <button class="hamburger" onclick="document.querySelector('.mob').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob">
+  <button class="mob-x" onclick="document.querySelector('.mob').classList.remove('open')">✕</button>
+  <a href="#about"      onclick="document.querySelector('.mob').classList.remove('open')">About</a>
+  <a href="#projects"   onclick="document.querySelector('.mob').classList.remove('open')">Work</a>
+  <a href="#experience" onclick="document.querySelector('.mob').classList.remove('open')">Journey</a>
+  <a href="#content"    onclick="document.querySelector('.mob').classList.remove('open')">Content</a>
+  <a href="#research"   onclick="document.querySelector('.mob').classList.remove('open')">Research</a>
+  <a href="#vision"     onclick="document.querySelector('.mob').classList.remove('open')">Vision</a>
+  <a href="#contact"    onclick="document.querySelector('.mob').classList.remove('open')">Work With Me</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-ey">
+      <div class="hero-ey-line"></div>
+      <span>Nigeria · Technology · AI · Innovation</span>
+    </div>
+    <h1>Building technology<br>that makes the world<br><span class="ital">meaningfully</span> better.</h1>
+    <div class="role-strip">
+      <span class="rtag on">Tech Entrepreneur</span>
+      <span class="rtag">Founder of Henacis</span>
+      <span class="rtag">AI Integrator</span>
+      <span class="rtag">Digital Creator</span>
+    </div>
+    <p class="hero-sub">I'm Emerie Jane — a technology entrepreneur building products, educating thousands on the future of digital innovation, and founding the companies that will define what's possible.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-p">View My Work →</a>
+      <a href="#contact"  class="btn-o">Work With Me</a>
+    </div>
+  </div>
+
+  <div class="hero-photo-wrap">
+    <div class="hero-glow"></div>
+    <div class="hero-photo-outer">
+      <img src="assets/people/emerie-jane-full.png" alt="Emerie Jane — Tech Entrepreneur & Founder of Henacis">
+      <div class="hero-photo-tag">
+        <div class="photo-tag-dot"></div>
+        <div class="photo-tag-text">
+          <strong>Emerie Jane</strong>
+          Tech Entrepreneur · Founder, Henacis
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ═══ ABOUT ═══ -->
+<div class="sw" id="about">
+  <div class="ey reveal"><div class="eyl"></div>About</div>
+  <div class="about-g">
+    <div class="about-photo reveal">
+      <img src="assets/people/emerie-jane-portrait.png" alt="Emerie Jane, founder of Henacis">
+      <div class="about-photo-badge">
+        <p><strong>Building in public</strong> — one deliberate decision at a time.</p>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <h2 class="stitle">One vision.<br>Built daily.</h2>
+      <p>Most people are told to wait until they're ready. I decided <strong>building was the fastest way to get ready</strong>. I'm a technology entrepreneur building digital products that solve problems worth solving.</p>
+      <p>I've been building the future: <em>premium websites</em> for businesses across Nigeria, <em>AI-integrated digital platforms</em>, and the product vision for what I believe will become Africa's leading eye care technology super-app.</p>
+      <p>I founded <strong>Henacis</strong> to house that vision — a technology innovation company built on the belief that making the world 1% better compounds into something extraordinary. I don't believe you have to wait until you're ready. <strong>I believe you get ready by building.</strong></p>
+      <div class="stat-row">
+        <div class="stat-box"><div class="sn">9+</div><div class="sl">Projects Built</div></div>
+        <div class="stat-box"><div class="sn">5+</div><div class="sl">Industries</div></div>
+        <div class="stat-box"><div class="sn">2025</div><div class="sl">Henacis Founded</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ PROJECTS ═══ -->
+<div class="sw" id="projects">
+  <div class="ey reveal"><div class="eyl"></div>Featured Work</div>
+  <h2 class="stitle reveal">Projects built with purpose.</h2>
+  <p class="ssub reveal">Every project starts with a real problem. Every solution is designed to outlast the build.</p>
+  <div class="proj-g">
+    <div class="pcard feat reveal">
+      <div class="pthumb cv-lgx">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="400" height="225" fill="#08061a"/><rect width="400" height="34" fill="#0d0b22"/><rect x="14" y="11" width="52" height="12" rx="2" fill="#6a3fbf" opacity=".9"/><rect x="130" y="14" width="32" height="6" rx="2" fill="#fff" opacity=".25"/><rect x="172" y="14" width="28" height="6" rx="2" fill="#fff" opacity=".2"/><rect x="210" y="14" width="36" height="6" rx="2" fill="#fff" opacity=".2"/><rect x="310" y="9" width="64" height="16" rx="4" fill="#7b2cff" opacity=".85"/><rect x="14" y="50" width="180" height="20" rx="3" fill="#fff" opacity=".85"/><rect x="14" y="78" width="130" height="14" rx="3" fill="#fff" opacity=".5"/><rect x="14" y="98" width="90" height="10" rx="2" fill="#7b2cff" opacity=".6"/><rect x="14" y="116" width="54" height="22" rx="5" fill="#7b2cff" opacity=".9"/><rect x="14" y="152" width="108" height="60" rx="6" fill="#140e30"/><rect x="14" y="152" width="108" height="35" rx="6" fill="#1c1040"/><rect x="22" y="196" width="60" height="6" rx="2" fill="#fff" opacity=".5"/><rect x="22" y="206" width="40" height="5" rx="2" fill="#7b2cff" opacity=".7"/><rect x="134" y="152" width="108" height="60" rx="6" fill="#140e30"/><rect x="134" y="152" width="108" height="35" rx="6" fill="#231550"/><rect x="142" y="196" width="60" height="6" rx="2" fill="#fff" opacity=".5"/><rect x="142" y="206" width="40" height="5" rx="2" fill="#7b2cff" opacity=".7"/><rect x="254" y="152" width="132" height="60" rx="6" fill="#140e30"/><rect x="254" y="152" width="132" height="35" rx="6" fill="#1a1040"/><rect x="262" y="196" width="60" height="6" rx="2" fill="#fff" opacity=".5"/><rect x="262" y="206" width="40" height="5" rx="2" fill="#7b2cff" opacity=".7"/><rect x="250" y="44" width="136" height="96" rx="8" fill="#1c1040" opacity=".8"/><rect x="268" y="58" width="100" height="68" rx="4" fill="#231550" opacity=".8"/></svg></div>
+        <span class="pstatus s-live">Live</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Boutique E-Commerce · Fashion</p>
+        <h3>Look Good Xclusive — Luxury Fashion Boutique</h3>
+        <p>Premium menswear e-commerce with custom motion system, 3D tilt product cards, magnetic buttons, Paystack integration, and a curated 700+ item catalog.</p>
+        <div class="ptechs"><span class="ptag">HTML/CSS/JS</span><span class="ptag">Paystack</span><span class="ptag">GSAP</span><span class="ptag">3D Tilt</span></div>
+        <a href="https://look-good-xclusive.vercel.app" target="_blank" rel="noopener" class="plink">View Project →</a>
+      </div>
+    </div>
+    <div class="pcard reveal">
+      <div class="pthumb cv-akogu">
+        <img src="assets/projects/dr-akogu-primary.jpg" alt="Dr. Akogu Okechukwu, author of the Contact Lens academic series" loading="lazy">
+        <span class="pstatus s-live">Live</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Lecturer Platform · Education</p>
+        <h3>Dr. Akogu's Academic Insights</h3>
+        <p>Digital storefront and academic brand for a university lecturer — book sales, resources, and professional positioning.</p>
+        <div class="ptechs"><span class="ptag">HTML/CSS</span><span class="ptag">Paystack</span></div>
+        <a href="https://dr-akogu-insights.vercel.app" target="_blank" rel="noopener" class="plink">View Project →</a>
+      </div>
+    </div>
+    <div class="pcard reveal">
+      <div class="pthumb cv-ghf">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3015" stop-opacity=".9"/><stop offset="1" stop-color="#040d06" stop-opacity=".95"/></linearGradient></defs><rect width="400" height="225" fill="#040d06"/><rect width="400" height="34" fill="#071208"/><rect x="14" y="11" width="70" height="12" rx="2" fill="#22c55e" opacity=".85"/><rect x="240" y="13" width="30" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="280" y="13" width="30" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="320" y="9" width="66" height="16" rx="4" fill="#16a34a" opacity=".9"/><rect x="0" y="34" width="400" height="110" fill="#071a09"/><rect x="0" y="34" width="400" height="110" fill="url(#gf)"/><rect x="20" y="52" width="180" height="18" rx="3" fill="#fff" opacity=".85"/><rect x="20" y="76" width="130" height="10" rx="2" fill="#fff" opacity=".45"/><rect x="20" y="92" width="60" height="22" rx="5" fill="#22c55e" opacity=".9"/><rect x="88" y="92" width="70" height="22" rx="5" fill="none" stroke="#22c55e" stroke-width="1" stroke-opacity=".6"/><rect x="14" y="156" width="116" height="58" rx="6" fill="#071208"/><rect x="14" y="156" width="116" height="36" rx="6" fill="#0a1c0c"/><rect x="20" y="200" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="20" y="208" width="45" height="4" rx="2" fill="#22c55e" opacity=".5"/><rect x="142" y="156" width="116" height="58" rx="6" fill="#071208"/><rect x="142" y="156" width="116" height="36" rx="6" fill="#0d2010"/><rect x="148" y="200" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="148" y="208" width="45" height="4" rx="2" fill="#22c55e" opacity=".5"/><rect x="270" y="156" width="116" height="58" rx="6" fill="#071208"/><rect x="270" y="156" width="116" height="36" rx="6" fill="#0a1c0c"/><rect x="276" y="200" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="276" y="208" width="45" height="4" rx="2" fill="#22c55e" opacity=".5"/></svg></div>
+        <span class="pstatus s-live">Live</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Agriculture · Nigeria</p>
+        <h3>GreenHarvest Farms</h3>
+        <p>Bringing a traditional agricultural business into the digital economy — product showcase and WhatsApp inquiry integration.</p>
+        <div class="ptechs"><span class="ptag">HTML/CSS/JS</span><span class="ptag">WhatsApp</span></div>
+        <a href="#contact" class="plink">Ask about this project →</a>
+      </div>
+    </div>
+    <div class="pcard feat reveal">
+      <div class="pthumb cv-dck">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="400" height="225" fill="#060a0e"/><rect width="400" height="34" fill="#0a0f15"/><rect x="14" y="11" width="60" height="12" rx="2" fill="#0ea5e9" opacity=".8"/><rect x="200" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="238" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="276" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="324" y="10" width="62" height="14" rx="4" fill="#0ea5e9" opacity=".85"/><rect x="20" y="48" width="150" height="18" rx="3" fill="#fff" opacity=".85"/><rect x="20" y="72" width="110" height="10" rx="2" fill="#fff" opacity=".4"/><rect x="20" y="88" width="80" height="8" rx="2" fill="#fff" opacity=".3"/><rect x="20" y="104" width="60" height="20" rx="4" fill="#0ea5e9" opacity=".9"/><rect x="88" y="104" width="60" height="20" rx="4" fill="none" stroke="#0ea5e9" stroke-width="1" stroke-opacity=".5"/><rect x="230" y="40" width="160" height="110" rx="8" fill="#0f1620"/><rect x="238" y="48" width="144" height="94" rx="5" fill="#141e2c"/><rect x="246" y="56" width="128" height="20" rx="3" fill="#0ea5e9" opacity=".15"/><rect x="246" y="82" width="80" height="8" rx="2" fill="#fff" opacity=".3"/><rect x="246" y="94" width="60" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="246" y="106" width="70" height="24" rx="4" fill="#0ea5e9" opacity=".5"/><rect x="14" y="162" width="88" height="52" rx="5" fill="#0a0f15"/><rect x="14" y="162" width="88" height="32" rx="5" fill="#111825"/><rect x="18" y="200" width="55" height="5" rx="2" fill="#fff" opacity=".35"/><rect x="18" y="208" width="35" height="4" rx="2" fill="#0ea5e9" opacity=".5"/><rect x="110" y="162" width="88" height="52" rx="5" fill="#0a0f15"/><rect x="110" y="162" width="88" height="32" rx="5" fill="#141c28"/><rect x="114" y="200" width="55" height="5" rx="2" fill="#fff" opacity=".35"/><rect x="114" y="208" width="35" height="4" rx="2" fill="#0ea5e9" opacity=".5"/><rect x="206" y="162" width="88" height="52" rx="5" fill="#0a0f15"/><rect x="206" y="162" width="88" height="32" rx="5" fill="#0f1820"/><rect x="210" y="200" width="55" height="5" rx="2" fill="#fff" opacity=".35"/><rect x="210" y="208" width="35" height="4" rx="2" fill="#0ea5e9" opacity=".5"/><rect x="302" y="162" width="84" height="52" rx="5" fill="#0a0f15"/><rect x="302" y="162" width="84" height="32" rx="5" fill="#111825"/><rect x="306" y="200" width="55" height="5" rx="2" fill="#fff" opacity=".35"/><rect x="306" y="208" width="35" height="4" rx="2" fill="#0ea5e9" opacity=".5"/></svg></div>
+        <span class="pstatus s-live">Live</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Tech Retail · Owerri</p>
+        <h3>Deechuks Tech & Gadgets</h3>
+        <p>Dark luxury gadget retail — admin dashboard, live product management, login system, WhatsApp integration, and full mobile responsiveness.</p>
+        <div class="ptechs"><span class="ptag">HTML/CSS/JS</span><span class="ptag">Admin Panel</span><span class="ptag">Dark UI</span><span class="ptag">WhatsApp</span></div>
+        <a href="#contact" class="plink">Ask about this project →</a>
+      </div>
+    </div>
+    <div class="pcard reveal">
+      <div class="pthumb cv-oxford">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="400" height="225" fill="#0e0604"/><rect width="400" height="34" fill="#160a06"/><rect x="14" y="11" width="80" height="12" rx="2" fill="#dc2626" opacity=".85"/><rect x="240" y="13" width="30" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="280" y="13" width="30" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="318" y="9" width="68" height="16" rx="4" fill="#b91c1c" opacity=".85"/><rect x="14" y="46" width="200" height="20" rx="3" fill="#fff" opacity=".85"/><rect x="14" y="72" width="150" height="10" rx="2" fill="#fff" opacity=".4"/><rect x="14" y="88" width="170" height="8" rx="2" fill="#fff" opacity=".3"/><rect x="14" y="106" width="64" height="22" rx="5" fill="#dc2626" opacity=".9"/><rect x="14" y="142" width="118" height="72" rx="6" fill="#160a06"/><rect x="14" y="142" width="118" height="20" rx="6" fill="#dc2626" opacity=".4"/><rect x="20" y="168" width="80" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="20" y="177" width="60" height="4" rx="2" fill="#fff" opacity=".25"/><rect x="20" y="186" width="70" height="4" rx="2" fill="#fff" opacity=".2"/><rect x="20" y="200" width="45" height="10" rx="3" fill="#dc2626" opacity=".6"/><rect x="146" y="142" width="118" height="72" rx="6" fill="#160a06"/><rect x="146" y="142" width="118" height="20" rx="6" fill="#b91c1c" opacity=".35"/><rect x="152" y="168" width="80" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="152" y="177" width="60" height="4" rx="2" fill="#fff" opacity=".25"/><rect x="152" y="200" width="45" height="10" rx="3" fill="#dc2626" opacity=".6"/><rect x="278" y="142" width="108" height="72" rx="6" fill="#160a06"/><rect x="278" y="142" width="108" height="20" rx="6" fill="#dc2626" opacity=".3"/><rect x="284" y="168" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="284" y="200" width="45" height="10" rx="3" fill="#dc2626" opacity=".6"/></svg></div>
+        <span class="pstatus s-live">Live</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Academic Notes Platform</p>
+        <h3>Oxford Notes</h3>
+        <p>Premium study resource platform with editorial design, payment integration, and student-first UX.</p>
+        <div class="ptechs"><span class="ptag">HTML/CSS/JS</span><span class="ptag">Education</span></div>
+        <a href="#contact" class="plink">Ask about this project →</a>
+      </div>
+    </div>
+    <div class="pcard reveal">
+      <div class="pthumb cv-hotel">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1f10" stop-opacity=".7"/><stop offset="1" stop-color="#0c0a08" stop-opacity="1"/></linearGradient></defs><rect width="400" height="225" fill="#0c0a08"/><rect width="400" height="152" fill="#1a1410"/><rect width="400" height="152" fill="url(#hg)"/><rect x="60" y="30" width="280" height="90" rx="3" fill="#241c12" opacity=".6"/><rect x="80" y="38" width="240" height="74" rx="2" fill="#2e2416" opacity=".5"/><rect x="100" y="45" width="80" height="60" fill="#1a1408" opacity=".8"/><rect x="192" y="45" width="80" height="60" fill="#1a1408" opacity=".8"/><rect x="100" y="45" width="80" height="60" fill="none" stroke="#b8935f" stroke-width=".5" stroke-opacity=".5"/><rect x="192" y="45" width="80" height="60" fill="none" stroke="#b8935f" stroke-width=".5" stroke-opacity=".5"/><rect x="14" y="12" width="70" height="12" rx="2" fill="#b8935f" opacity=".9"/><rect x="150" y="14" width="30" height="8" rx="2" fill="#fff" opacity=".4"/><rect x="192" y="14" width="30" height="8" rx="2" fill="#fff" opacity=".35"/><rect x="234" y="14" width="30" height="8" rx="2" fill="#fff" opacity=".35"/><rect x="320" y="10" width="66" height="14" rx="3" fill="#b8935f" opacity=".85"/><rect x="110" y="95" width="180" height="14" rx="2" fill="#f5efe4" opacity=".85"/><rect x="140" y="113" width="120" height="8" rx="2" fill="#b8935f" opacity=".75"/><rect x="158" y="127" width="84" height="18" rx="5" fill="#b8935f" opacity=".9"/><rect x="0" y="152" width="400" height="40" fill="#1a1410"/><rect x="14" y="160" width="80" height="22" rx="4" fill="#241c12" stroke="#b8935f" stroke-width=".5" stroke-opacity=".6"/><rect x="104" y="160" width="80" height="22" rx="4" fill="#241c12" stroke="#b8935f" stroke-width=".5" stroke-opacity=".6"/><rect x="194" y="160" width="60" height="22" rx="4" fill="#241c12" stroke="#b8935f" stroke-width=".5" stroke-opacity=".6"/><rect x="264" y="160" width="80" height="22" rx="4" fill="#b8935f" opacity=".9"/><rect x="20" y="167" width="50" height="6" rx="2" fill="#f5efe4" opacity=".5"/><rect x="110" y="167" width="50" height="6" rx="2" fill="#f5efe4" opacity=".5"/><rect x="200" y="167" width="36" height="6" rx="2" fill="#f5efe4" opacity=".5"/><rect x="272" y="167" width="54" height="6" rx="2" fill="#fff" opacity=".85"/><rect x="14" y="198" width="118" height="20" rx="4" fill="#1a1410"/><rect x="18" y="203" width="70" height="5" rx="2" fill="#f5efe4" opacity=".5"/><rect x="18" y="211" width="45" height="4" rx="2" fill="#b8935f" opacity=".7"/><rect x="142" y="198" width="118" height="20" rx="4" fill="#1a1410"/><rect x="146" y="203" width="70" height="5" rx="2" fill="#f5efe4" opacity=".5"/><rect x="146" y="211" width="45" height="4" rx="2" fill="#b8935f" opacity=".7"/><rect x="270" y="198" width="116" height="20" rx="4" fill="#1a1410"/><rect x="274" y="203" width="70" height="5" rx="2" fill="#f5efe4" opacity=".5"/><rect x="274" y="211" width="45" height="4" rx="2" fill="#b8935f" opacity=".7"/></svg></div>
+        <span class="pstatus s-concept">Concept</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Hospitality · In Design</p>
+        <h3>Luxury Hotel Website</h3>
+        <p>Immersive hospitality experience — full-screen rooms, booking engine, premium guest journey.</p>
+        <div class="ptechs"><span class="ptag">In Design</span></div>
+        <a href="#contact" class="plink">Interested? →</a>
+      </div>
+    </div>
+    <div class="pcard reveal">
+      <div class="pthumb cv-hosp">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="400" height="225" fill="#040e14"/><rect width="400" height="34" fill="#061218"/><rect x="14" y="11" width="80" height="12" rx="2" fill="#0891b2" opacity=".85"/><rect x="240" y="13" width="30" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="280" y="13" width="30" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="316" y="9" width="70" height="16" rx="4" fill="#0891b2" opacity=".85"/><rect x="14" y="46" width="200" height="20" rx="3" fill="#fff" opacity=".85"/><rect x="14" y="72" width="155" height="10" rx="2" fill="#fff" opacity=".4"/><rect x="14" y="88" width="130" height="8" rx="2" fill="#fff" opacity=".28"/><rect x="14" y="106" width="62" height="22" rx="5" fill="#0891b2" opacity=".9"/><rect x="84" y="106" width="62" height="22" rx="5" fill="none" stroke="#0891b2" stroke-width="1" stroke-opacity=".5"/><rect x="260" y="44" width="120" height="110" rx="8" fill="#061a24"/><rect x="305" y="62" width="30" height="74" rx="3" fill="#0891b2" opacity=".3"/><rect x="273" y="89" width="94" height="22" rx="3" fill="#0891b2" opacity=".3"/><rect x="14" y="148" width="116" height="66" rx="6" fill="#061218"/><rect x="14" y="148" width="116" height="22" rx="6" fill="#0891b2" opacity=".2"/><rect x="20" y="176" width="80" height="6" rx="2" fill="#fff" opacity=".45"/><rect x="20" y="186" width="60" height="5" rx="2" fill="#fff" opacity=".25"/><rect x="20" y="198" width="45" height="12" rx="3" fill="#0891b2" opacity=".5"/><rect x="142" y="148" width="116" height="66" rx="6" fill="#061218"/><rect x="142" y="148" width="116" height="22" rx="6" fill="#0891b2" opacity=".15"/><rect x="148" y="176" width="80" height="6" rx="2" fill="#fff" opacity=".45"/><rect x="148" y="186" width="60" height="5" rx="2" fill="#fff" opacity=".25"/><rect x="148" y="198" width="45" height="12" rx="3" fill="#0891b2" opacity=".5"/><rect x="270" y="148" width="116" height="66" rx="6" fill="#061218"/><rect x="270" y="148" width="116" height="22" rx="6" fill="#0891b2" opacity=".18"/><rect x="276" y="176" width="80" height="6" rx="2" fill="#fff" opacity=".45"/><rect x="276" y="186" width="60" height="5" rx="2" fill="#fff" opacity=".25"/><rect x="276" y="198" width="45" height="12" rx="3" fill="#0891b2" opacity=".5"/></svg></div>
+        <span class="pstatus s-concept">Concept</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Healthcare · In Design</p>
+        <h3>Modern Hospital Website</h3>
+        <p>Patient-first digital experience — appointment booking, specialist directories, health resources.</p>
+        <div class="ptechs"><span class="ptag">In Design</span></div>
+        <a href="#contact" class="plink">Interested? →</a>
+      </div>
+    </div>
+    <div class="pcard reveal">
+      <div class="pthumb cv-dental">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="400" height="225" fill="#030f0a"/><rect width="400" height="34" fill="#051410"/><rect x="14" y="11" width="80" height="12" rx="2" fill="#10b981" opacity=".85"/><rect x="240" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="278" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="316" y="9" width="70" height="16" rx="4" fill="#059669" opacity=".85"/><rect x="14" y="46" width="185" height="18" rx="3" fill="#fff" opacity=".85"/><rect x="14" y="70" width="140" height="10" rx="2" fill="#10b981" opacity=".6"/><rect x="14" y="86" width="160" height="8" rx="2" fill="#fff" opacity=".28"/><rect x="14" y="100" width="160" height="6" rx="2" fill="#fff" opacity=".2"/><rect x="14" y="116" width="60" height="22" rx="5" fill="#10b981" opacity=".9"/><ellipse cx="310" cy="100" rx="55" ry="65" fill="#051c12" opacity=".8"/><ellipse cx="310" cy="90" rx="38" ry="44" fill="#062414" opacity=".9"/><rect x="285" y="106" width="50" height="28" rx="5" fill="#041c10" opacity=".9"/><ellipse cx="310" cy="88" rx="28" ry="32" fill="#10b981" opacity=".12"/><rect x="14" y="152" width="116" height="62" rx="6" fill="#051410"/><rect x="26" y="162" width="30" height="30" rx="15" fill="#10b981" opacity=".15"/><rect x="22" y="196" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="22" y="205" width="50" height="4" rx="2" fill="#10b981" opacity=".5"/><rect x="142" y="152" width="116" height="62" rx="6" fill="#051410"/><rect x="154" y="162" width="30" height="30" rx="15" fill="#10b981" opacity=".15"/><rect x="150" y="196" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="150" y="205" width="50" height="4" rx="2" fill="#10b981" opacity=".5"/><rect x="270" y="152" width="116" height="62" rx="6" fill="#051410"/><rect x="282" y="162" width="30" height="30" rx="15" fill="#10b981" opacity=".15"/><rect x="278" y="196" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="278" y="205" width="50" height="4" rx="2" fill="#10b981" opacity=".5"/></svg></div>
+        <span class="pstatus s-concept">Concept</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Dental · In Design</p>
+        <h3>Premium Dental Clinic Website</h3>
+        <p>Trust-building presence — services, team bios, and online appointments.</p>
+        <div class="ptechs"><span class="ptag">In Design</span></div>
+        <a href="#contact" class="plink">Interested? →</a>
+      </div>
+    </div>
+    <div class="pcard reveal">
+      <div class="pthumb cv-rest">
+        <div class="psvg" style="width:100%;height:100%;position:absolute;inset:0;"><svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><defs><linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e1010" stop-opacity=".5"/><stop offset="1" stop-color="#0e0404" stop-opacity="1"/></linearGradient></defs><rect width="400" height="225" fill="#0e0404"/><rect width="400" height="34" fill="#130606"/><rect x="14" y="11" width="80" height="12" rx="2" fill="#dc2626" opacity=".8"/><rect x="234" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="272" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="310" y="13" width="28" height="8" rx="2" fill="#fff" opacity=".2"/><rect x="352" y="9" width="40" height="16" rx="4" fill="#dc2626" opacity=".75"/><rect x="0" y="34" width="400" height="120" fill="#1a0808"/><rect x="0" y="34" width="400" height="120" fill="url(#rg)"/><ellipse cx="200" cy="110" rx="80" ry="20" fill="#1a0808" opacity=".8"/><rect x="176" y="72" width="4" height="40" rx="2" fill="#f5efe4" opacity=".7"/><ellipse cx="178" cy="72" rx="5" ry="3" fill="#fcd34d" opacity=".9"/><rect x="220" y="78" width="3" height="34" rx="2" fill="#f5efe4" opacity=".6"/><ellipse cx="221" cy="78" rx="4" ry="2.5" fill="#fcd34d" opacity=".9"/><rect x="70" y="50" width="260" height="16" rx="3" fill="#f5efe4" opacity=".85"/><rect x="120" y="71" width="160" height="10" rx="2" fill="#dc2626" opacity=".7"/><rect x="140" y="88" width="120" height="20" rx="5" fill="#dc2626" opacity=".85"/><rect x="14" y="162" width="118" height="54" rx="6" fill="#130606"/><rect x="14" y="162" width="118" height="30" rx="6" fill="#1a0808"/><rect x="20" y="198" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="20" y="207" width="45" height="4" rx="2" fill="#dc2626" opacity=".55"/><rect x="142" y="162" width="118" height="54" rx="6" fill="#130606"/><rect x="142" y="162" width="118" height="30" rx="6" fill="#200c0c"/><rect x="148" y="198" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="148" y="207" width="45" height="4" rx="2" fill="#dc2626" opacity=".55"/><rect x="270" y="162" width="116" height="54" rx="6" fill="#130606"/><rect x="270" y="162" width="116" height="30" rx="6" fill="#1a0808"/><rect x="276" y="198" width="70" height="5" rx="2" fill="#fff" opacity=".4"/><rect x="276" y="207" width="45" height="4" rx="2" fill="#dc2626" opacity=".55"/></svg></div>
+        <span class="pstatus s-concept">Concept</span>
+      </div>
+      <div class="pbody">
+        <p class="plbl">Restaurant · In Design</p>
+        <h3>Restaurant Website</h3>
+        <p>Atmospheric dining experience — menu showcase, table reservations, brand storytelling.</p>
+        <div class="ptechs"><span class="ptag">In Design</span></div>
+        <a href="#contact" class="plink">Interested? →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ EXPERIENCE ═══ -->
+<div class="sw" id="experience">
+  <div class="ey reveal"><div class="eyl"></div>Experience</div>
+  <h2 class="stitle reveal">The journey so far.</h2>
+  <p class="ssub reveal">Not a straight line. A deliberate one.</p>
+  <div class="tl reveal">
+    <div class="tli">
+      <div class="tl-dt">2025 – Present</div>
+      <h3>Founder & CEO — Henacis Technology</h3>
+      <p class="tl-role">Technology Innovation Company · Nigeria</p>
+      <p>Founded Henacis to house my growing portfolio of technology products — websites, AI integrations, digital platforms, and the long-horizon vision for Africa-first innovation. Building in public while building real things.</p>
+    </div>
+    <div class="tli">
+      <div class="tl-dt">2023 – Present</div>
+      <h3>Freelance Web Developer & Designer</h3>
+      <p class="tl-role">Independent · Nigeria</p>
+      <p>Designing and building premium websites for clients across e-commerce, academia, agriculture, retail, and professional services. Every project a deliberate exercise in solving real problems with elegant technology.</p>
+    </div>
+    <div class="tli">
+      <div class="tl-dt">2022 – Present</div>
+      <h3>Digital Creator & Educator</h3>
+      <p class="tl-role">YouTube · Social Media · Nigeria</p>
+      <p>Creating content educating thousands on AI tools, technology entrepreneurship, and what's possible when you decide to start building before you feel ready.</p>
+    </div>
+    <div class="tli">
+      <div class="tl-dt">The Future</div>
+      <h3>Future Builder</h3>
+      <p class="tl-role">The work that's still ahead</p>
+      <p>The eye care super-app. A SaaS platform. Healthcare AI. The things I'm building toward — and the ones I haven't imagined yet. The future belongs to those who build it.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ SKILLS ═══ -->
+<div class="sw" id="skills">
+  <div class="ey reveal"><div class="eyl"></div>Skills</div>
+  <h2 class="stitle reveal">What I bring to the table.</h2>
+  <div class="sk-g">
+    <div class="sk-item reveal"><div class="sk-icon">🤖</div><div class="sk-name">AI Integration</div></div>
+    <div class="sk-item reveal"><div class="sk-icon">💻</div><div class="sk-name">Web Development</div></div>
+    <div class="sk-item reveal"><div class="sk-icon">🎨</div><div class="sk-name">UI/UX Design</div></div>
+    <div class="sk-item reveal"><div class="sk-icon">♟️</div><div class="sk-name">Business Strategy</div></div>
+    <div class="sk-item reveal"><div class="sk-icon">📽️</div><div class="sk-name">Content Creation</div></div>
+    <div class="sk-item reveal"><div class="sk-icon">✦</div><div class="sk-name">Branding</div></div>
+    <div class="sk-item reveal"><div class="sk-icon">📡</div><div class="sk-name">Digital Marketing</div></div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ CONTENT ═══ -->
+<div class="sw" id="content">
+  <div class="ey reveal"><div class="eyl"></div>Content</div>
+  <h2 class="stitle reveal">Ideas in motion.</h2>
+  <p class="ssub reveal">Sharing what I learn about AI, technology entrepreneurship, and building while in school.</p>
+  <div class="ct-g reveal">
+    <div class="yt-box">
+      <div class="yt-ph">
+        <div class="yt-play">▶</div>
+        <p class="yt-lbl">YouTube channel coming soon — tutorials on AI tools, websites, and tech entrepreneurship from Nigeria</p>
+      </div>
+      <div class="yt-info">
+        <h4>How I Build Premium Websites Using AI Tools</h4>
+        <p>A walkthrough of the exact tools and workflow I use to deliver world-class websites as a student founder.</p>
+      </div>
+    </div>
+    <div class="ct-side">
+      <div class="ct-card"><div class="ct-cat">Short-Form</div><h4>Why AI is the Great Equaliser for African Entrepreneurs</h4><p>The tools available now would have required a team of 20 just five years ago.</p><span class="ct-tag">Instagram · Thread</span></div>
+      <div class="ct-card"><div class="ct-cat">Article · Coming Soon</div><h4>Building the Eye Care App Africa Needs</h4><p>The product vision, the market gap, and why now is exactly the right time.</p><span class="ct-tag">Blog · In Draft</span></div>
+      <div class="ct-card"><div class="ct-cat">YouTube · Coming Soon</div><h4>Building a Company From Scratch: The Real Story</h4><p>What building a company actually looks like — the tools, the tradeoffs, and the truth.</p><span class="ct-tag">YouTube · In Production</span></div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<div class="sw" id="testimonials">
+  <div class="ey reveal"><div class="eyl"></div>Testimonials</div>
+  <h2 class="stitle reveal">What clients say.</h2>
+  <div class="ts-g">
+    <div class="tcard reveal">
+      <div class="tstars">★★★★★</div>
+      <blockquote>"Emerie delivered a website that completely transformed how our brand shows up online. Premium quality, fast delivery, zero hand-holding needed. I didn't expect this level of work from someone still in school — which says everything."</blockquote>
+      <div class="tauth"><div class="tavatar">DK</div><div><div class="tname">Deechuks</div><div class="trole">CEO, Deechuks Tech & Gadgets · Owerri</div></div></div>
+    </div>
+    <div class="tcard reveal">
+      <div class="tstars">★★★★★</div>
+      <blockquote>"She understood my vision before I finished explaining it. The website is exactly what I envisioned — clean, professional, perfect for my academic audience. I get compliments on it constantly."</blockquote>
+      <div class="tauth"><div class="tavatar">DA</div><div><div class="tname">Dr. Akogu</div><div class="trole">University Lecturer & Author</div></div></div>
+    </div>
+    <div class="tcard reveal">
+      <div class="tstars">★★★★★</div>
+      <blockquote>"GreenHarvest finally has a digital presence we're proud of. The website brought in inquiries within the first week. Working with Emerie felt like working with a seasoned professional."</blockquote>
+      <div class="tauth"><div class="tavatar">GH</div><div><div class="tname">GreenHarvest Farms</div><div class="trole">Agricultural Business · Nigeria</div></div></div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ RESEARCH & PUBLICATIONS ═══ -->
+<div class="sw" id="research">
+  <div class="ey reveal"><div class="eyl"></div>Research & Publications</div>
+  <h2 class="stitle reveal">Knowledge creates impact<br>when it's shared.</h2>
+  <p class="ssub reveal">Original research, academic publications, thought leadership, and ongoing investigations at the intersection of healthcare, technology, AI, and innovation.</p>
+
+  <!-- Research papers -->
+  <h3 style="font-family:var(--fd);font-size:20px;font-weight:700;margin-bottom:20px;color:var(--glight);" class="reveal">Original Research</h3>
+  <div class="res-g">
+    <div class="rcard wide reveal">
+      <div class="rc-top">
+        <div class="rc-icon ic-b">👁️</div>
+        <div class="rbadges"><span class="rbadge rb-r">Academic Research</span><span class="rbadge rb-p">In Progress</span></div>
+      </div>
+      <h3>Ocular Consequences of Elevated Bilirubin Levels: A Clinical and Literature Review</h3>
+      <p>An investigation into structural and functional ocular changes associated with hyperbilirubinemia — examining retinal, corneal, and lens pathology across neonatal and adult patient populations.</p>
+      <div class="rc-meta"><span>📅 2024–2025</span><span>🏷️ Vision Science · Systemic Disease</span><span>📄 Academic Paper</span></div>
+      <span class="rc-link rc-pending">Manuscript in progress — not yet published</span>
+    </div>
+    <div class="rcard reveal">
+      <div class="rc-top">
+        <div class="rc-icon ic-b">🧠</div>
+        <div class="rbadges"><span class="rbadge rb-r">Research</span></div>
+      </div>
+      <h3>Neural Zones of the Retina: Mapping Visual Information Processing Pathways</h3>
+      <p>Detailed study of retinal neural processing zones and their clinical implications in optometric diagnosis.</p>
+      <div class="rc-meta"><span>📅 2024</span><span>🏷️ Retinal Science</span></div>
+      <span class="rc-link rc-pending">Manuscript in progress — not yet published</span>
+    </div>
+    <div class="rcard reveal">
+      <div class="rc-top">
+        <div class="rc-icon ic-g">🔍</div>
+        <div class="rbadges"><span class="rbadge rb-r">Research</span></div>
+      </div>
+      <h3>Ametropia and Refractive Error Patterns in Nigerian University Students</h3>
+      <p>Epidemiological analysis of refractive errors with clinical recommendations for improved screening in academic institutions.</p>
+      <div class="rc-meta"><span>📅 2024</span><span>🏷️ Public Eye Health · Nigeria</span></div>
+      <span class="rc-link rc-pending">Manuscript in progress — not yet published</span>
+    </div>
+    <div class="rcard reveal">
+      <div class="rc-top">
+        <div class="rc-icon ic-p">🤖</div>
+        <div class="rbadges"><span class="rbadge rb-p">In Progress</span></div>
+      </div>
+      <h3>AI in Optometric Diagnostics: Applications and Potential in Sub-Saharan Africa</h3>
+      <p>Scoping review of AI-assisted diagnostic tools in optometry and their potential to close eye care gaps across Sub-Saharan Africa.</p>
+      <div class="rc-meta"><span>📅 2025 – Ongoing</span><span>🏷️ AI · Healthcare · Africa</span></div>
+      <span class="rc-link rc-pending">Ongoing research — not yet published</span>
+    </div>
+  </div>
+
+  <!-- Articles -->
+  <h3 style="font-family:var(--fd);font-size:20px;font-weight:700;margin:48px 0 20px;color:var(--glight);" class="reveal">Articles & Insights</h3>
+  <div class="art-g">
+    <div class="acard reveal"><div class="acard-cover cv-eye"><div class="ac-icon">👁️</div><div class="ac-title">Eye Care in the Digital Age</div><div class="ac-line"></div></div><div class="acard-body"><div class="acat">Vision Science</div><h3>Why 2.2 Billion People Live with Preventable Vision Impairment</h3><p>A deep look at the global vision crisis and the technology solutions already within reach.</p><div class="art-meta"><span>Coming Soon</span><span class="art-read">Read →</span></div></div></div>
+    <div class="acard reveal"><div class="acard-cover cv-ai"><div class="ac-icon">🤖</div><div class="ac-title">AI & Healthcare</div><div class="ac-line"></div></div><div class="acard-body"><div class="acat">Artificial Intelligence</div><h3>How AI Is Transforming Clinical Optometry — And Why Africa Must Pay Attention</h3><p>What's real, what's hype, and what it means for eye care across Africa.</p><div class="art-meta"><span>Coming Soon</span><span class="art-read">Read →</span></div></div></div>
+    <div class="acard reveal"><div class="acard-cover cv-biz"><div class="ac-icon">🚀</div><div class="ac-title">Building While in School</div><div class="ac-line"></div></div><div class="acard-body"><div class="acat">Entrepreneurship</div><h3>You Don't Need to Wait: A Student Founder's Honest Guide</h3><p>The real tools, tactics, and mindset shifts that make it possible to build while still in school.</p><div class="art-meta"><span>Coming Soon</span><span class="art-read">Read →</span></div></div></div>
+    <div class="acard reveal"><div class="acard-cover cv-afr"><div class="ac-icon">🌍</div><div class="ac-title">Africa's Tech Future</div><div class="ac-line"></div></div><div class="acard-body"><div class="acat">Innovation · Africa</div><h3>Africa's Tech Ecosystem Doesn't Need to Copy Silicon Valley — It Needs to Leapfrog It</h3><p>Building Africa-first technology that solves Africa-specific problems.</p><div class="art-meta"><span>Coming Soon</span><span class="art-read">Read →</span></div></div></div>
+    <div class="acard reveal"><div class="acard-cover cv-edu"><div class="ac-icon">📚</div><div class="ac-title">Education & Technology</div><div class="ac-line"></div></div><div class="acard-body"><div class="acat">Education</div><h3>The EdTech Gap in Nigerian Healthcare Education</h3><p>How technology can supplement outdated teaching methods in Nigerian health science schools.</p><div class="art-meta"><span>Coming Soon</span><span class="art-read">Read →</span></div></div></div>
+    <div class="acard reveal"><div class="acard-cover cv-fut"><div class="ac-icon">⚡</div><div class="ac-title">Future Trends</div><div class="ac-line"></div></div><div class="acard-body"><div class="acat">Innovation</div><h3>10 Technologies That Will Define Africa by 2035</h3><p>Forward-looking analysis of technologies most likely to reshape Africa's healthcare, education, and economy.</p><div class="art-meta"><span>Coming Soon</span><span class="art-read">Read →</span></div></div></div>
+  </div>
+
+  <!-- Research Areas -->
+  <h3 style="font-family:var(--fd);font-size:20px;font-weight:700;margin:48px 0 20px;color:var(--glight);" class="reveal">Research Areas</h3>
+  <div class="areas-g">
+    <div class="area-card reveal"><div class="area-icon">👁️</div><div class="area-name">Vision Science & Eye Health</div><div class="area-desc">Clinical optometry, retinal science, ocular disease, and preventive eye care in African contexts.</div></div>
+    <div class="area-card reveal"><div class="area-icon">🤖</div><div class="area-name">Artificial Intelligence</div><div class="area-desc">AI in clinical diagnosis, healthcare automation, and AI ethics in low-resource settings.</div></div>
+    <div class="area-card reveal"><div class="area-icon">🏥</div><div class="area-name">Healthcare Innovation</div><div class="area-desc">Digital health infrastructure, telemedicine, and systemic change in African healthcare delivery.</div></div>
+    <div class="area-card reveal"><div class="area-icon">💻</div><div class="area-name">Technology & Software</div><div class="area-desc">Product development, AI-integrated platforms, and the intersection of tech and human behaviour.</div></div>
+    <div class="area-card reveal"><div class="area-icon">📚</div><div class="area-name">Education & Knowledge</div><div class="area-desc">EdTech design, accessible science communication, and open knowledge in emerging markets.</div></div>
+  </div>
+
+  <!-- In Progress -->
+  <h3 style="font-family:var(--fd);font-size:20px;font-weight:700;margin:48px 0 20px;color:var(--glight);" class="reveal">Research in Progress</h3>
+  <div class="ip-g">
+    <div class="ip-card reveal"><div class="ip-top"><div class="ip-icon">👁️</div><span class="ip-status st-p">In Progress</span></div><h4>AI-Assisted Retinal Screening for Rural Nigerian Communities</h4><p>Investigating feasibility of low-cost AI retinal tools for deployment in underserved communities lacking specialist eye care.</p><div class="ip-bar"><div class="ip-fill" style="width:40%"></div></div><div class="ip-lbl">Research phase · 40%</div></div>
+    <div class="ip-card reveal"><div class="ip-top"><div class="ip-icon">🧬</div><span class="ip-status st-r">Under Review</span></div><h4>Digital Health Literacy Among Nigerian University Students</h4><p>Cross-sectional survey assessing digital health literacy and its implications for health technology adoption.</p><div class="ip-bar"><div class="ip-fill" style="width:75%"></div></div><div class="ip-lbl">Under peer review · 75%</div></div>
+    <div class="ip-card reveal"><div class="ip-top"><div class="ip-icon">📱</div><span class="ip-status st-p">In Progress</span></div><h4>mHealth App Design for Chronic Eye Disease Adherence</h4><p>Mobile health framework for improving patient adherence in glaucoma and diabetic retinopathy management.</p><div class="ip-bar"><div class="ip-fill" style="width:30%"></div></div><div class="ip-lbl">Design phase · 30%</div></div>
+    <div class="ip-card reveal"><div class="ip-top"><div class="ip-icon">🌐</div><span class="ip-status st-s">Coming Soon</span></div><h4>Paystack vs Flutterwave: Infrastructure for African Healthcare SaaS</h4><p>Technical analysis of Nigeria's leading payment infrastructure options for healthcare SaaS models.</p><div class="ip-bar"><div class="ip-fill" style="width:15%"></div></div><div class="ip-lbl">Early stage · 15%</div></div>
+    <div class="ip-card reveal"><div class="ip-top"><div class="ip-icon">📊</div><span class="ip-status st-s">Coming Soon</span></div><h4>Economics of Eye Care Access in Sub-Saharan Africa</h4><p>Economic modelling of eye care access barriers and the productivity costs of untreated vision impairment.</p><div class="ip-bar"><div class="ip-fill" style="width:10%"></div></div><div class="ip-lbl">Planning phase · 10%</div></div>
+    <div class="ip-card reveal"><div class="ip-top"><div class="ip-icon">🎓</div><span class="ip-status st-r">Under Review</span></div><h4>Optometry Education Reform in Nigeria</h4><p>Critical review of Nigerian optometry curricula — evaluating technology integration against international standards.</p><div class="ip-bar"><div class="ip-fill" style="width:60%"></div></div><div class="ip-lbl">Writing phase · 60%</div></div>
+  </div>
+
+  <!-- Phil quote -->
+  <div class="phil-box reveal" style="margin-top:48px;">
+    <div class="phil-box::before"></div>
+    <blockquote>"I believe knowledge creates the greatest impact when it is <span class="hl">shared</span>. Through research, innovation, and education, my goal is to develop <span class="hl">practical solutions</span>, contribute to scientific knowledge, and make <span class="hl">complex ideas accessible</span> to everyone."</blockquote>
+    <p class="phil-cite">— Emerie Jane · Publications Philosophy</p>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ VISION ═══ -->
+<div class="sw" id="vision">
+  <div class="vis-box reveal">
+    <div class="ey"><div class="eyl"></div>The Vision</div>
+    <h2 class="stitle">Technology that<br>actually changes things.</h2>
+    <div class="vis-body">
+      <div>
+        <p>I don't build websites for the sake of building websites. Every project — every design decision, every product choice — is in service of a longer mission: <strong>building technology that makes the world meaningfully better.</strong></p>
+        <br>
+        <p>Africa has 1.4 billion people, the world's youngest population, and systemic gaps in healthcare, education, and economic infrastructure. I believe AI-integrated, thoughtfully designed, purpose-built technology is the fastest path to closing those gaps.</p>
+        <br>
+        <p>My eye care super-app is just the beginning. Henacis is the vehicle. The decade ahead is the canvas.</p>
+      </div>
+      <div class="vpillars">
+        <div class="vpillar"><div class="vp-ic">👁️</div><div><div class="vp-t">Eye Care for All</div><div class="vp-d">Africa's first comprehensive eye care platform — telehealth, education, community, and care in one app.</div></div></div>
+        <div class="vpillar"><div class="vp-ic">🤖</div><div><div class="vp-t">AI That Empowers</div><div class="vp-d">AI that gives small Nigerian businesses access to tools that once required enterprise budgets.</div></div></div>
+        <div class="vpillar"><div class="vp-ic">🌍</div><div><div class="vp-t">Africa-First Innovation</div><div class="vp-d">Building from Nigeria, for Africa, with global standards — not waiting for Silicon Valley.</div></div></div>
+        <div class="vpillar"><div class="vp-ic">📚</div><div><div class="vp-t">Education as Infrastructure</div><div class="vp-d">Teaching the next generation of African builders that the tools are available and the time is now.</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══ CONTACT ═══ -->
+<div class="sw" id="contact">
+  <div class="con-g">
+    <div class="con-left reveal">
+      <div class="ey"><div class="eyl"></div>Get In Touch</div>
+      <h2>Let's build something worth building.</h2>
+      <p>Whether you need a world-class website, want to explore AI integration, have a speaking opportunity, or just want to connect — I'd love to hear from you.</p>
+      <div class="con-opts">
+        <a href="mailto:chiemeriejane1@gmail.com" class="con-opt" target="_blank">
+          <span class="con-ic" style="color:#EA4335;"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span>
+          <span>chiemeriejane1@gmail.com</span>
+        </a>
+        <a href="https://wa.me/2349037826709" class="con-opt" target="_blank">
+          <span class="con-ic" style="color:#25D366;"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></span>
+          <span>+234 903 782 6709 (WhatsApp)</span>
+        </a>
+        <a href="https://github.com/Emeriejane" class="con-opt" target="_blank" rel="noopener">
+          <span class="con-ic"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.303 3.438 9.8 8.207 11.387.6.113.793-.26.793-.577 0-.285-.01-1.04-.016-2.04-3.338.725-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.755-1.333-1.755-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.333-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.323 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.553 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.604-.015 2.898-.015 3.293 0 .319.192.694.801.576C20.566 21.797 24 17.301 24 12c0-6.627-5.373-12-12-12z"/></svg></span>
+          <span>Emeriejane on GitHub</span>
+        </a>
+      </div>
+      <p class="con-soc-note">Other social profiles will be linked here once verified.</p>
+    </div>
+    <form class="cf reveal" id="contactForm">
+      <div class="ff2">
+        <div class="ff"><label>First Name</label><input type="text" id="cfFirst" placeholder="John" required></div>
+        <div class="ff"><label>Last Name</label><input type="text" id="cfLast" placeholder="Doe" required></div>
+      </div>
+      <div class="ff"><label>Email Address</label><input type="email" id="cfEmail" placeholder="you@company.com" required></div>
+      <div class="ff"><label>What do you need?</label>
+        <select id="cfPurpose">
+          <option value="">Select a purpose</option>
+          <option>Website Development</option>
+          <option>AI Integration</option>
+          <option>Business Consultation</option>
+          <option>Speaking Opportunity</option>
+          <option>Collaboration / Partnership</option>
+          <option>Just saying hi 👋</option>
+        </select>
+      </div>
+      <div class="ff"><label>Message</label><textarea rows="5" id="cfMessage" placeholder="Tell me about your project, idea, or how we can work together..." required></textarea></div>
+      <button type="submit" class="fsub">Send Message →</button>
+    </form>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="fi">
+    <div class="fn">Emerie <span>Jane</span></div>
+    <div class="flinks">
+      <a href="#about">About</a>
+      <a href="#projects">Work</a>
+      <a href="#experience">Journey</a>
+      <a href="#research">Research</a>
+      <a href="#vision">Vision</a>
+      <a href="https://henacis.netlify.app" target="_blank" rel="noopener">Henacis →</a>
+      <a href="https://henacis-projects.netlify.app" target="_blank" rel="noopener">Projects →</a>
+      <a href="https://henacis-academy-blueprint.netlify.app" target="_blank" rel="noopener">Academy →</a>
+    </div>
+    <div class="fsoc-row">
+      <a href="https://github.com/Emeriejane" class="soc-a" title="GitHub" target="_blank" rel="noopener" aria-label="Emerie Jane on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.303 3.438 9.8 8.207 11.387.6.113.793-.26.793-.577 0-.285-.01-1.04-.016-2.04-3.338.725-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.755-1.333-1.755-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.333-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.323 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.553 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.604-.015 2.898-.015 3.293 0 .319.192.694.801.576C20.566 21.797 24 17.301 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
+    </div>
+    <p class="fsoc-note">Verified profile — additional official accounts will be added once confirmed.</p>
+  </div>
+  <div class="fbot">
+    <p>© 2025 Emerie Jane. All rights reserved.</p>
+    <div class="fhc">Powered by <a href="https://henacis.netlify.app" target="_blank" rel="noopener"><img src="assets/brand/henacis-logo.png" alt="Henacis"> Henacis</a></div>
+  </div>
+</footer>
+
+<script>
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e,i) => {
+    if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('visible'),i*50); obs.unobserve(e.target); }
+  });
+},{threshold:0.05});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+window.addEventListener('scroll',()=>{
+  document.querySelector('nav').style.padding = window.scrollY>60 ? '12px 52px' : '18px 52px';
+});
+const tags = document.querySelectorAll('.rtag');
+let cur = 0;
+setInterval(()=>{
+  tags[cur].classList.remove('on');
+  cur = (cur+1)%tags.length;
+  tags[cur].classList.add('on');
+}, 2400);
+</script>
+
+<!-- THEME TOGGLE -->
+<button class="theme-toggle" id="themeBtn" data-tip="Light mode" aria-label="Toggle theme">
+  <svg class="icon-dark" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#00A8F0">
+    <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+  </svg>
+  <svg class="icon-light" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#0055BB">
+    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+  </svg>
+</button>
+<script>
+(function() {
+  const btn  = document.getElementById('themeBtn');
+  const body = document.body;
+  const KEY  = 'ej-theme';
+
+  function applyTheme(mode) {
+    if (mode === 'light') {
+      body.classList.add('light');
+      btn.setAttribute('data-tip', 'Dark mode');
+    } else {
+      body.classList.remove('light');
+      btn.setAttribute('data-tip', 'Light mode');
+    }
+    localStorage.setItem(KEY, mode);
+  }
+
+  // Restore saved preference (default = dark)
+  const saved = localStorage.getItem(KEY) || 'dark';
+  applyTheme(saved);
+
+  btn.addEventListener('click', function() {
+    const next = body.classList.contains('light') ? 'dark' : 'light';
+    applyTheme(next);
+  });
+})();
+</script>
+
+<script>
+(function() {
+  const form = document.getElementById('contactForm');
+  if (!form) return;
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const first = document.getElementById('cfFirst').value.trim();
+    const last = document.getElementById('cfLast').value.trim();
+    const email = document.getElementById('cfEmail').value.trim();
+    const purpose = document.getElementById('cfPurpose').value;
+    const message = document.getElementById('cfMessage').value.trim();
+    const subject = encodeURIComponent('Website inquiry' + (purpose ? ': ' + purpose : ''));
+    const body = encodeURIComponent(
+      'Name: ' + first + ' ' + last + '\n' +
+      'Email: ' + email + '\n' +
+      (purpose ? 'Purpose: ' + purpose + '\n' : '') +
+      '\n' + message
+    );
+    window.location.href = 'mailto:chiemeriejane1@gmail.com?subject=' + subject + '&body=' + body;
+  });
+})();
+</script>
+
+</body>
+</html>
